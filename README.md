@@ -1,19 +1,14 @@
 <div align="center">
 
-# Vinícius Brettas
+<img src="assets/banner.svg" alt="Vinícius Brêttas — Systems Analyst | Software Developer" width="800" />
 
-**Analista de Sistemas | Software Developer**
-
-Java 21 · Spring Boot · Enterprise Applications
-
-[LinkedIn](https://www.linkedin.com/in/viniciusbrettas)
-[E-mail](mailto:viniciusbrettas22@gmail.com)
+[![LinkedIn](assets/linkedin.svg)](https://www.linkedin.com/in/viniciusbrettas) [![E-mail](assets/contact.svg)](mailto:viniciusbrettas22@gmail.com)
 
 </div>
 
 ---
 
-## Sobre mim | About me
+## 01 / Sobre mim | About me
 
 Analista de Sistemas com aproximadamente quatro anos de experiência em desenvolvimento, sustentação e modernização de aplicações corporativas, com foco em backend Java, integrações e sistemas de RH e gestão de terceiros.
 
@@ -26,28 +21,15 @@ Systems Analyst with approximately four years of experience developing, maintain
 - Sustentação de sistemas em produção, resolução de incidentes e débitos técnicos.
 - Automação de entregas com CI/CD e documentação técnica.
 
-## Tecnologias | Tech stack
+## 02 / Tecnologias | Tech stack
 
-| Área / Area | Tecnologias / Technologies |
-| --- | --- |
-| Backend | `Java 21` `Spring Boot` |
-| Frontend | `React` `Angular` `Vue.js` |
-| Banco de dados / Databases | `PostgreSQL` `Oracle` |
-| DevOps & Quality | `Docker` `OpenShift` `Jenkins` · SonarQube · Checkmarx |
-| Segurança / Security | `Keycloak` · Apigee · OAuth 2.0 |
+![Java 21, Spring Boot, React, Angular, Vue.js, PostgreSQL, Oracle, Docker, OpenShift, Jenkins, SonarQube, Checkmarx, Keycloak, Apigee, OAuth 2.0](assets/tech-stack.svg)
 
-## Projetos em destaque | Featured projects
+## 03 / Atividade | GitHub activity
 
-| Projeto / Project | Descrição / Description |
-| --- | --- |
-| [ThirdHub API](https://github.com/vinicius-brettas/thirdhub-api) | Gestão de contratos, terceiros, delegações e aprovações / Third-party management and approval workflows. |
-| [ThirdHub Web](https://github.com/vinicius-brettas/thirdhub-web) | Interface web de gestão de terceiros / Third-party management web interface. |
-| [Controle de Ponto API](https://github.com/vinicius-brettas/controle-ponto-api) | Registro de ponto, banco de horas e fluxos de aprovação / Time tracking and approval workflows. |
-| [API Integração](https://github.com/vinicius-brettas/api-integracao) | Projeto de integração / Integration project. |
+![GitHub statistics](assets/github-stats.svg)
 
-> Alguns repositórios podem exigir autorização de acesso. / Some repositories may require access permission.
-
-## Atividade | GitHub activity
+![Language distribution](assets/languages.svg)
 
 <!-- activity:start -->
 
@@ -56,6 +38,16 @@ Aguardando primeira execução / Awaiting first workflow run.
 <!-- activity:end -->
 
 [Histórico de contribuições / Contribution history](https://github.com/vinicius-brettas)
+
+
+## 04 / Projetos em destaque | Featured projects
+
+<a href="https://github.com/vinicius-brettas/thirdhub-api"><img src="assets/thirdhub-api.svg" width="48%" alt="ThirdHub API — Third-party management"/></a> <a href="https://github.com/vinicius-brettas/thirdhub-web"><img src="assets/thirdhub-web.svg" width="48%" alt="ThirdHub Web — Management platform"/></a>
+
+<a href="https://github.com/vinicius-brettas/controle-ponto-api"><img src="assets/controle-ponto-api.svg" width="48%" alt="Controle de Ponto — Time tracking"/></a> <a href="https://github.com/vinicius-brettas/api-integracao"><img src="assets/api-integracao.svg" width="48%" alt="API Integração — Enterprise integrations"/></a>
+
+> Alguns repositórios podem exigir autorização de acesso. / Some repositories may require access permission.
+
 
 ---
 
