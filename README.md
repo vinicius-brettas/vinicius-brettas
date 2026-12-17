@@ -33,7 +33,27 @@ Systems Analyst with approximately four years of experience developing, maintain
 
 <!-- activity:start -->
 
-Aguardando primeira execução / Awaiting first workflow run.
+### Pull requests públicos | Public pull requests
+
+Últimos 365 dias, excluindo este perfil / Last 365 days, excluding this profile.
+
+| Total | Merged | Open |
+| ---: | ---: | ---: |
+| 0 | 0 | 0 |
+
+### Atividade recente | Recent activity
+
+| Repository | Pull request | Status |
+| --- | --- | --- |
+| — | No public pull requests | — |
+
+### Linguagens | Languages
+
+Percentual de bytes de código em repositórios públicos próprios, sem forks / Share of code bytes in owned public repositories, excluding forks.
+
+- HTML: 100.0%
+
+_Updated automatically using GitHub Actions._
 
 <!-- activity:end -->
 
